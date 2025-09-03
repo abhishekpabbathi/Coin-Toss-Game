@@ -1,0 +1,60 @@
+/* Write your CSS here */
+* {
+  margin: 0px;
+}
+.bg-container {
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(to right, #f9d423, #e2a139);
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card-container {
+  height: 85vh;
+  width: 60vw;
+  background-color: white;
+  background-size: cover;
+  border-radius: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.main-heading {
+  color: #a35200;
+  text-align: center;
+  font-size: 60px;
+}
+.paragraph {
+  color: black;
+  font-size: 40px;
+  padding-top: 30px;
+  gap: 10px;
+}
+.image {
+  height: 320px;
+  width: 320px;
+  gap: 10px;
+}
+.button {
+  margin-top: 10px;
+  color: #a35200;
+  background-color: #f9d423;
+  border-radius: 10px;
+  border-style: none;
+  height: 50px;
+  width: 170px;
+  font-weight: bold;
+  font-size: 20px;
+}
+.result {
+  display: flex;
+  flex-direction: row;
+  gap: 45px;
+  padding-top: 30px;
+  font-size: 40px;
+  font-weight: bold;
+}
